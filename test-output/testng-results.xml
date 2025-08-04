@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-04T11:53:22 IST" name="Default suite" finished-at="2025-08-04T11:54:04 IST" duration-ms="42558">
+    <groups>
+    </groups>
+    <test started-at="2025-08-04T11:53:22 IST" name="Default test" finished-at="2025-08-04T11:54:04 IST" duration-ms="42558">
+      <class name="LoginTest.LoginpageTest">
+        <test-method is-config="true" signature="Base()[pri:0, instance:LoginTest.LoginpageTest@42a48628]" started-at="2025-08-04T11:53:22 IST" name="Base" finished-at="2025-08-04T11:53:26 IST" duration-ms="4602" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Base -->
+        <test-method signature="Ptest1()[pri:1, instance:LoginTest.LoginpageTest@42a48628]" started-at="2025-08-04T11:53:26 IST" name="Ptest1" finished-at="2025-08-04T11:53:26 IST" duration-ms="218" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Ptest1 -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:LoginTest.LoginpageTest@42a48628]" started-at="2025-08-04T11:53:26 IST" name="teardown" finished-at="2025-08-04T11:53:27 IST" duration-ms="284" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="Base()[pri:0, instance:LoginTest.LoginpageTest@42a48628]" started-at="2025-08-04T11:53:27 IST" name="Base" finished-at="2025-08-04T11:53:31 IST" duration-ms="4311" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Base -->
+        <test-method signature="Ptest2()[pri:2, instance:LoginTest.LoginpageTest@42a48628]" started-at="2025-08-04T11:53:31 IST" name="Ptest2" finished-at="2025-08-04T11:53:42 IST" duration-ms="10878" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Ptest2 -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:LoginTest.LoginpageTest@42a48628]" started-at="2025-08-04T11:53:42 IST" name="teardown" finished-at="2025-08-04T11:53:42 IST" duration-ms="471" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="Base()[pri:0, instance:LoginTest.LoginpageTest@42a48628]" started-at="2025-08-04T11:53:42 IST" name="Base" finished-at="2025-08-04T11:53:47 IST" duration-ms="4211" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Base -->
+        <test-method signature="Ptest3()[pri:3, instance:LoginTest.LoginpageTest@42a48628]" started-at="2025-08-04T11:53:47 IST" name="Ptest3" finished-at="2025-08-04T11:53:59 IST" duration-ms="12435" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Ptest3 -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:LoginTest.LoginpageTest@42a48628]" started-at="2025-08-04T11:53:59 IST" name="teardown" finished-at="2025-08-04T11:54:00 IST" duration-ms="503" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+        <test-method is-config="true" signature="Base()[pri:0, instance:LoginTest.LoginpageTest@42a48628]" started-at="2025-08-04T11:54:00 IST" name="Base" finished-at="2025-08-04T11:54:04 IST" duration-ms="4160" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Base -->
+        <test-method signature="Ptest4()[pri:4, instance:LoginTest.LoginpageTest@42a48628]" started-at="2025-08-04T11:54:04 IST" name="Ptest4" finished-at="2025-08-04T11:54:04 IST" duration-ms="173" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Ptest4 -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:LoginTest.LoginpageTest@42a48628]" started-at="2025-08-04T11:54:04 IST" name="teardown" finished-at="2025-08-04T11:54:04 IST" duration-ms="255" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- LoginTest.LoginpageTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
